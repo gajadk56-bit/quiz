@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="quiz-container">
+    <h2 id="question">Question text</h2>
+
+    <div class="options">
+      <button class="option" onclick="selectAnswer(0)"></button>
+      <button class="option" onclick="selectAnswer(1)"></button>
+      <button class="option" onclick="selectAnswer(2)"></button>
+      <button class="option" onclick="selectAnswer(3)"></button>
+    </div>
+
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+
+    <div id="result" class="result hidden">
+      <h2>Your Score</h2>
+      <p id="scoreText"></p>
+      <button onclick="restartQuiz()">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="quizz.js"></script>
+</body>
+</html>
